@@ -39,3 +39,4 @@ mvn test
 `-Denv=qa` is the default and uses a local browser. `-Denv=staging` uses the Docker Grid. Any `-Dbrowser`, `-Dhost`, `-DhubUrl`, or `-Dbrowser.version` value overrides the property file.
 
 Registration rows live in `src/test/resources/testdata/registration.csv`. Amazon search terms live in `src/test/resources/testdata/amazon.xlsx`. A `${unique}` token in a CSV cell becomes a new value on each read.
+
